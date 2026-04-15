@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim - Karakan Production</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Poppins,sans-serif;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:white;
+    }
+
+    /* HEADER */
+    header{
+      display:flex;
+      justify-content:flex-start;
+      align-items:center;
+      padding:18px 100px;
+      background:#000;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    .left{
+      display:flex;
+      align-items:center;
+      gap:40px;
+    }
+
+    .logo{
+      height:60px;
+      width:auto;
+      object-fit:contain;
+    }
+
+    nav{
+      display:flex;
+      gap:20px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-size:14px;
+      opacity:0.85;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#e50914;
+      opacity:1;
+    }
+
+    /* SAYFA */
+    .container{
+      display:flex;
+      gap:60px;
+      padding:80px 100px;
+    }
+
+    .form-box{
+      flex:1;
+      background:#1a1a1a;
+      padding:30px;
+      border-radius:12px;
+    }
+
+    h1{
+      color:#e50914;
+      margin-bottom:20px;
+    }
+
+    input, textarea{
+      width:100%;
+      padding:12px;
+      margin-top:10px;
+      margin-bottom:15px;
+      border:none;
+      border-radius:6px;
+      background:#2a2a2a;
+      color:white;
+    }
+
+    button{
+      background:#e50914;
+      color:white;
+      border:none;
+      padding:12px 20px;
+      cursor:pointer;
+      border-radius:6px;
+      width:100%;
+      font-weight:bold;
+    }
+
+    .info-box{
+      flex:1;
+      padding:30px;
+    }
+
+    .brand{
+      font-size:26px;
+      font-weight:600;
+      color:#e50914;
+      margin-bottom:15px;
+    }
+
+    .desc{
+      font-size:14px;
+      opacity:0.85;
+      line-height:1.6;
+      margin-bottom:25px;
+    }
+
+    .info-title{
+      color:#e50914;
+      margin-top:15px;
+      font-size:16px;
+    }
+
+    .info-text{
+      margin-top:5px;
+      font-size:14px;
+      opacity:0.9;
+      line-height:1.5;
+    }
+
+    @media(max-width:900px){
+      header{
+        flex-direction:column;
+        gap:10px;
+        padding:20px;
+      }
+
+      .left{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      .container{
+        flex-direction:column;
+        padding:40px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="left">
+    <img src="images/logo.png" class="logo" alt="Karakan Production Logo">
+
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="index.html#about">Hakkımızda</a>
+      <a href="index.html#series">Dizi</a>
+      <a href="index.html#films">Film</a>
+      <a href="index.html#short">Short Drama</a>
+      <a href="index.html#actors">Oyuncular</a>
+    </nav>
+  </div>
+</header>
+
+<!-- SAYFA -->
+<div class="container">
+
+  <!-- FORM -->
+  <div class="form-box">
+    <h1>İletişim</h1>
+
+    <input type="text" placeholder="Ad Soyad">
+    <input type="email" placeholder="E-posta">
+    <textarea rows="6" placeholder="Mesajınız"></textarea>
+
+    <button>Gönder</button>
+  </div>
+
+  <!-- BİLGİ -->
+  <div class="info-box">
+
+    <div class="brand">KARAKAN PRODUCTION</div>
+
+    <div class="desc">
+      “Senin Hikayen” yaklaşımıyla yola çıkan bu prodüksiyon markası, hikâye anlatımını merkezine alarak dizi ve film sektöründe yeni nesil bir bakış açısı sunar. Yenilikçi, cesur ve dinamik yapısıyla özgün projeler üretmeyi hedefler. Güçlü görsel anlatım dili ve yaratıcı prodüksiyon anlayışıyla, hem yerel hem de uluslararası alanda dikkat çeken işler ortaya koyarak kısa sürede sektörde kendine sağlam bir yer edinmeyi amaçlar.
+    </div>
+
+    <div class="info-title">Adresimiz</div>
+    <div class="info-text">
+      Balmumcu, Enderunlu İsmail Hakkı Bey Sokak No:3,<br>
+      34349 Beşiktaş/İstanbul
+    </div>
+
+    <div class="info-title">Email</div>
+    <div class="info-text">info@karakanproduction.com</div>
+
+    <div class="info-title">Telefon</div>
+    <div class="info-text">+90 (212) 347 34 50</div>
+
+    <div class="info-title">Çalışma Saatleri</div>
+    <div class="info-text">
+      Pzt-Cum: 09:00-18:30<br>
+      Haftasonu: Kapalı
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

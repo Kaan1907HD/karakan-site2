@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karakan Production</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{background:#0f0f0f;color:#fff;overflow-x:hidden;}
+
+    header{
+      display:flex;
+      justify-content:flex-start;
+      align-items:center;
+      padding:18px 100px;
+      background:#000;
+      position:relative;
+      z-index:1000;
+    }
+
+    .left{
+      display:flex;
+      align-items:center;
+      gap:40px;
+    }
+
+    .logo{
+      height:60px;
+      width:auto;
+      object-fit:contain;
+    }
+
+    nav{
+      display:flex;
+      gap:20px;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#fff;
+      font-size:14px;
+      opacity:0.85;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#e50914;
+      opacity:1;
+    }
+
+    .hero{
+      height:90vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.95)),
+      url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba');
+      background-size:cover;
+      background-position:center;
+      padding:20px;
+    }
+
+    .hero h2{font-size:48px;color:#e50914;margin-bottom:15px;}
+    .hero p{max-width:600px;opacity:0.8;}
+
+    section{padding:60px 50px;}
+
+    h3{margin-bottom:20px;color:#e50914;font-size:28px;}
+
+    /* NETFLIX ROW */
+    .netflix-row{
+  display:flex;
+  gap:15px;
+  overflow-x:auto;
+  padding-bottom:10px;
+  scroll-snap-type:x mandatory;
+  scroll-behavior:smooth;
+
+  padding-left:20px;
+  padding-top:15px;
+}
+
+.netflix-row .card:first-child{
+  margin-left:4px;
+}
+
+    .netflix-row::-webkit-scrollbar{display:none;}
+
+    /* 🔥 FIXLENMİŞ CARD */
+    .card{
+      background:#1a1a1a;
+      padding:15px;
+      border-radius:12px;
+      transition:0.25s ease;
+      text-align:center;
+      cursor:pointer;
+      flex:0 0 auto;
+      width:220px;
+      scroll-snap-align:start;
+
+      /* önemli fix */
+      overflow:hidden;
+    }
+
+    /* 🔥 DAHA YUMUŞAK HOVER */
+    .card:hover{
+      transform:scale(1.05);
+      box-shadow:0 8px 20px rgba(229,9,20,0.35);
+    }
+
+    /* FOTO */
+    .card img{
+      width:100%;
+      height:260px;
+      object-fit:cover;
+      border-radius:10px;
+      margin-bottom:10px;
+      transition:0.3s ease;
+    }
+
+    /* FOTO HOVER ZOOM KONTROLLÜ */
+    .card:hover img{
+      transform:scale(1.03);
+    }
+
+    .coming-soon{
+      font-size:16px;
+      font-weight:600;
+      color:#e50914;
+      padding:80px 0;
+    }
+
+    /* FOOTER */
+    .bottom-footer{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:25px 100px;
+      background:linear-gradient(90deg, #3b0000, #7a0b0b, #3b0000);
+      margin-top:60px;
+    }
+
+    .footer-logo{
+      height:45px;
+      object-fit:contain;
+      opacity:0.9;
+    }
+
+    .footer-right{
+      display:flex;
+      gap:25px;
+    }
+
+    .footer-right a{
+      display:flex;
+      align-items:center;
+      gap:6px;
+      font-size:13px;
+      color:white;
+      text-decoration:none;
+      opacity:0.8;
+      transition:0.3s;
+    }
+
+    .footer-right a:hover{
+      color:#e50914;
+      opacity:1;
+    }
+
+    .social-icon{
+      width:18px;
+      height:18px;
+      object-fit:contain;
+    }
+
+    @media(max-width:768px){
+      header{flex-direction:column;gap:10px;}
+      .left{flex-direction:column;gap:10px;}
+      nav{flex-wrap:wrap;justify-content:center;}
+
+      .bottom-footer{
+        flex-direction:column;
+        gap:15px;
+        padding:25px;
+        text-align:center;
+      }
+
+      .footer-right{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .hero h2{font-size:32px;}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="left">
+    <img src="images/logo.png" class="logo" alt="logo">
+
+    <nav>
+      <a href="#about">Hakkımızda</a>
+      <a href="#series">Dizi</a>
+      <a href="#films">Film</a>
+      <a href="#short">Short Drama</a>
+      <a href="#actors">Oyuncularımız</a>
+      <a href="contact.html">İletişim</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <h2>Hikayeleri Hayata Geçiriyoruz</h2>
+  <p>Dizi, film ve short drama alanında yaratıcı prodüksiyon çözümleri.</p>
+</div>
+
+<section id="about">
+  <h3>Hakkımızda</h3>
+  <p>“Senin Hikayen” yaklaşımıyla yola çıkan bu prodüksiyon markası, dizi ve film sektörüne yeni bir bakış açısı kazandırmak amacıyla kurulmuştur.<br><br>
+Genç yetenekleri destekleyen dinamik bir üretim ekosistemi oluşturmayı hedefler.</p>
+</section>
+
+<section id="series">
+  <h3>Dizi Projeleri</h3>
+  <div class="netflix-row">
+    <div class="card"><div class="coming-soon">Çok Yakında</div></div>
+    <div class="card"><div class="coming-soon">Çok Yakında</div></div>
+    <div class="card"><div class="coming-soon">Çok Yakında</div></div>
+  </div>
+</section>
+
+<section id="films">
+  <h3>Film Projeleri</h3>
+  <div class="netflix-row">
+    <div class="card"><div class="coming-soon">Çok Yakında</div></div>
+    <div class="card"><div class="coming-soon">Çok Yakında</div></div>
+    <div class="card"><div class="coming-soon">Çok Yakında</div></div>
+  </div>
+</section>
+
+<section id="short">
+  <h3>Short Drama</h3>
+  <div class="netflix-row">
+    <div class="card"><div class="coming-soon">Çok Yakında</div></div>
+    <div class="card"><div class="coming-soon">Çok Yakında</div></div>
+    <div class="card"><div class="coming-soon">Çok Yakında</div></div>
+  </div>
+</section>
+
+<section id="actors">
+  <h3>Oyuncularımız</h3>
+  <div class="netflix-row">
+
+    <div class="card">
+      <img src="images/foto1.jpeg">
+      <p>Kaan ÇATALKAYA</p>
+    </div>
+
+    <div class="card">
+      <img src="images/foto2.jpeg">
+      <p>Oyuncu 2</p>
+    </div>
+
+    <div class="card">
+      <img src="images/foto3.jpeg">
+      <p>Yunus Emre</p>
+    </div>
+
+    <div class="card">
+      <img src="images/foto4.jpeg">
+      <p>Okan HAYIR</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="bottom-footer">
+
+  <div>
+    <img src="images/logo.png" class="footer-logo" alt="logo">
+  </div>
+
+  <div class="footer-right">
+    <a href="https://facebook.com"><img src="images/facebook.png" class="social-icon"> Facebook</a>
+    <a href="https://instagram.com"><img src="images/instagram.png" class="social-icon"> Instagram</a>
+    <a href="https://x.com"><img src="images/x.png" class="social-icon"> X</a>
+    <a href="https://youtube.com"><img src="images/youtube.png" class="social-icon"> YouTube</a>
+  </div>
+
+</footer>
+
+</body>
+</html>
